@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Anthropic, PBC. Created by Matthew D. Schwartz; code written by Claude (Anthropic) under his supervision. See NOTICE and LICENSE at the repository root.
+#
+# The one version of the Workflow this repository is built against: the layout of the
+# ledgers under cases/ is the one its tools check.
+repository: https://github.com/MetaEconomics/AIDataEditorWorkflow
+version: 0.1.0

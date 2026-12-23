@@ -1,0 +1,40 @@
+{
+  "notice": "This record is licensed under the MIT License (LICENSE at the repository root); the printed values it quotes remain the article's under the article's terms (NOTICE).",
+  "values": [
+    {
+      "value_id": "txt_p1_estimated_million_children_died_7_6",
+      "label": "estimated number of children who died before the age of five in 2010, in millions (cited from Liu et al. (2012))",
+      "printed": "7.6",
+      "status": "NOT-REPRODUCIBLE",
+      "status_reason": "NOT-A-CALCULATION",
+      "declares_runnable": "yes",
+      "reproduced": null,
+      "reproduced_se": null,
+      "reproduced_se_method": "none",
+      "log_checkable": "no",
+      "logged": "",
+      "comparison_leg": "",
+      "tolerance_source": "",
+      "engine_value_source": "",
+      "comparison_class": "",
+      "printed_parsed": null,
+      "printed_decimals": null
+    }
+  ],
+  "appearances": [
+    {
+      "appearance_id": "article_introduction_p1_1",
+      "value_id": "txt_p1_estimated_million_children_died_7_6",
+      "doc": "article",
+      "section": "introduction",
+      "page": "1",
+      "seq": 1,
+      "element": "text",
+      "location": "txt_p2_l20_n2",
+      "detail": "IN 2010, AN ESTIMATED 7.6 MILLION CHILDREN died before",
+      "published": "7.6",
+      "inferential": []
+    }
+  ],
+  "alternatives": []
+}

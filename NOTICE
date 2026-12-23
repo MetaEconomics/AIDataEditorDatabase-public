@@ -1,0 +1,42 @@
+AI Data Editor Database
+Copyright (c) 2026 Anthropic, PBC. Created by Matthew D. Schwartz; code written by Claude (Anthropic) under his supervision. This is not an officially supported Anthropic product; it is
+maintained by Matthew D. Schwartz (https://github.com/MetaEconomics).
+The AI Data Editor project is a collaboration of Matthew D. Schwartz with Isaiah Andrews and Jesse M. Shapiro.
+
+Licensing
+---------
+This repository is released under the MIT License (see LICENSE). The licence
+covers the prose, documentation pages and records (the case ledgers)
+written for the AI Data Editor Database.
+Third-party material is not covered by that statement;
+it keeps its own licenses and copyright notices (see THIRD_PARTY.md).
+A ledger can also quote a figure of a third party (for example, the estimate of
+the natural rate of interest that the Federal Reserve Bank of New York
+publishes); such a figure keeps its owner's terms, which THIRD_PARTY.md names.
+
+Material quoted from the articles and the replication packages
+--------------------------------------------------------------
+Values, passages and table excerpts quoted from the published articles and their
+appendices remain subject to the articles' terms. They appear in the case
+ledgers. They are quoted for criticism, comment and verification of the published results, each with the article's journal and year:
+the purposes for which fair use (17 U.S.C. 107) and the right of quotation (Berne Convention, Article 10(1)) allow quotation with attribution.
+The articles' text is quoted in short passages. Numbers are quoted as the checks
+need them. The ledgers also name folders and files of a
+replication package by the paths they have in the package; those
+names, which can include the names of the package's authors, of other people or
+of code repositories, are the package's own. None of this material is covered by the MIT
+License above; its copyright stays with its owners.
+
+GPL, LGPL and AGPL
+------------------
+No file of this repository carries a GPL, LGPL or AGPL licence: no
+SPDX-License-Identifier line in it names one of these licences.
+
+Non-affiliation and trademarks
+------------------------------
+This database is an independent review. It is not affiliated with, sponsored by
+or endorsed by the journals or their publishers, the authors of the articles
+reviewed, or the vendors of the software named here. Stata, MATLAB, SAS, GAUSS,
+EViews, Mathematica, NAG, IMSL, TOMLAB, Gurobi and the other product names used
+here are trademarks of their respective owners and are used only to identify
+that software.

@@ -1,0 +1,85 @@
+{
+  "notice": "This record is licensed under the MIT License (LICENSE at the repository root); the printed values it quotes remain the article's under the article's terms (NOTICE).",
+  "values": [
+    {
+      "value_id": "txt_p1_checks_case_grid_16",
+      "label": "16, text p. 1: checks the case with 16 grid points for completeness",
+      "printed": "16",
+      "status": "NOT-REPRODUCIBLE",
+      "status_reason": "NOT-A-CALCULATION",
+      "declares_runnable": "yes",
+      "reproduced": null,
+      "reproduced_se": null,
+      "reproduced_se_method": "none",
+      "log_checkable": "no",
+      "logged": "",
+      "comparison_leg": "",
+      "tolerance_source": "",
+      "engine_value_source": "",
+      "comparison_class": "",
+      "printed_parsed": null,
+      "printed_decimals": null
+    },
+    {
+      "value_id": "txt_p2_result_seems_hold_16",
+      "label": "16, text p. 2: this result seems to hold for eight and 16 grid points",
+      "printed": "16",
+      "status": "NOT-REPRODUCIBLE",
+      "status_reason": "NOT-A-CALCULATION",
+      "declares_runnable": "yes",
+      "reproduced": null,
+      "reproduced_se": null,
+      "reproduced_se_method": "none",
+      "log_checkable": "no",
+      "logged": "",
+      "comparison_leg": "",
+      "tolerance_source": "",
+      "engine_value_source": "",
+      "comparison_class": "",
+      "printed_parsed": null,
+      "printed_decimals": null
+    }
+  ],
+  "appearances": [
+    {
+      "appearance_id": "article_body_p1_1",
+      "value_id": "txt_p1_checks_case_grid_16",
+      "doc": "article",
+      "section": "body",
+      "page": "1",
+      "seq": 1,
+      "element": "text",
+      "location": "txt_p1_l10_n1",
+      "detail": "checks the case with 16 grid points for completeness",
+      "published": "16",
+      "inferential": []
+    },
+    {
+      "appearance_id": "article_body_p2_1",
+      "value_id": "txt_p2_result_seems_hold_16",
+      "doc": "article",
+      "section": "body",
+      "page": "2",
+      "seq": 1,
+      "element": "text",
+      "location": "txt_p2_l4_n1",
+      "detail": "to hold for eight and 16 grid points",
+      "published": "16",
+      "inferential": []
+    },
+    {
+      "appearance_id": "article_body_p2_2",
+      "value_id": "txt_p2_result_seems_hold_16",
+      "doc": "article",
+      "section": "body",
+      "page": "2",
+      "seq": 2,
+      "element": "text",
+      "location": "txt_p2_l10_n2",
+      "detail": "ergodic distribution generated with 16 grid points",
+      "published": "16",
+      "inferential": []
+    }
+  ],
+  "alternatives": []
+}

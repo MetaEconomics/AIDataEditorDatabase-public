@@ -1,0 +1,40 @@
+{
+  "notice": "This record is licensed under the MIT License (LICENSE at the repository root); the printed values it quotes remain the article's under the article's terms (NOTICE).",
+  "values": [
+    {
+      "value_id": "txt_p1_the_true_likelihood_implied_1_1",
+      "label": "equation number of the model whose implied likelihood step 3 uses",
+      "printed": "(1.1)",
+      "status": "NOT-REPRODUCIBLE",
+      "status_reason": "NOT-A-CALCULATION",
+      "declares_runnable": "yes",
+      "reproduced": null,
+      "reproduced_se": null,
+      "reproduced_se_method": "none",
+      "log_checkable": "no",
+      "logged": "",
+      "comparison_leg": "",
+      "tolerance_source": "",
+      "engine_value_source": "",
+      "comparison_class": "",
+      "printed_parsed": null,
+      "printed_decimals": null
+    }
+  ],
+  "appearances": [
+    {
+      "appearance_id": "article_body_p1_1",
+      "value_id": "txt_p1_the_true_likelihood_implied_1_1",
+      "doc": "article",
+      "section": "body",
+      "page": "1",
+      "seq": 1,
+      "element": "text",
+      "location": "txt_p1_l31_n1",
+      "detail": "true likelihood implied by model (1.1)",
+      "published": "(1.1)",
+      "inferential": []
+    }
+  ],
+  "alternatives": []
+}

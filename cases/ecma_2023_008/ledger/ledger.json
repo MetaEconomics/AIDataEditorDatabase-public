@@ -1,0 +1,40 @@
+{
+  "notice": "This record is licensed under the MIT License (LICENSE at the repository root); the printed values it quotes remain the article's under the article's terms (NOTICE).",
+  "values": [
+    {
+      "value_id": "txt_p1_extreme_poverty_measured_18",
+      "label": "18%, text p. 1: extreme poverty measured by the World Bank spiked to 18%",
+      "printed": "18%",
+      "status": "NOT-REPRODUCIBLE",
+      "status_reason": "NOT-A-CALCULATION",
+      "declares_runnable": "",
+      "reproduced": null,
+      "reproduced_se": null,
+      "reproduced_se_method": "none",
+      "log_checkable": "no",
+      "logged": "",
+      "comparison_leg": "",
+      "tolerance_source": "",
+      "engine_value_source": "",
+      "comparison_class": "",
+      "printed_parsed": null,
+      "printed_decimals": null
+    }
+  ],
+  "appearances": [
+    {
+      "appearance_id": "article_body_p1_1",
+      "value_id": "txt_p1_extreme_poverty_measured_18",
+      "doc": "article",
+      "section": "body",
+      "page": "1",
+      "seq": 1,
+      "element": "text",
+      "location": "txt_p1_l30_n1",
+      "detail": "the World Bank spiked to 18%",
+      "published": "18%",
+      "inferential": []
+    }
+  ],
+  "alternatives": []
+}
